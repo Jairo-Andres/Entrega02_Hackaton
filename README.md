@@ -4,6 +4,8 @@
 [![Android](https://img.shields.io/badge/Android-7.0_o_superior-34A853?logo=android&logoColor=white)](https://developer.android.com)
 [![Firebase](https://img.shields.io/badge/Firebase-Auth_·_Firestore_·_Storage-DD2C00?logo=firebase&logoColor=white)](https://firebase.google.com)
 
+[English](#english)
+
 **App Android de turismo para la región de Aguadas, Caldas.** Los visitantes descubren lugares, los ubican en un mapa y dejan reseñas. Los propietarios publican sus sitios y leen lo que opinan de ellos.
 
 <img src="app/src/main/res/drawable/logo_remasterizado.jpg" alt="Logo de TuristicApp: una brújula junto al nombre de la app" width="560">
@@ -67,6 +69,16 @@ app/src/main/java/com/example/entrega02/
 - No tiene pruebas automáticas más allá de las que crea la plantilla de Android Studio.
 - Las rutas usan el servidor público de demostración de OSRM, sin garantía de disponibilidad.
 - Los textos mezclan español e inglés.
+
+## English
+
+**Android tourism app for the Aguadas region in Caldas, Colombia.** Visitors discover places, find them on a map and leave reviews. Owners publish their places and read what people think of them. The app's text mixes Spanish and English.
+
+- **Map:** Google Maps with the user's location and driving routes from OSRM. It switches between day and night styles using the phone's light sensor, and the marker turns with the phone.
+- **Data:** Firebase Authentication, Cloud Firestore and Cloud Storage.
+- **Stack:** Kotlin 1.9, Android SDK 34, View Binding, OkHttp, Glide and Picasso.
+
+It was my first hackathon project, built in 2024 by a team of four Systems Engineering students. To run it, open it in Android Studio with your own Firebase project and Google Maps key.
 
 ## Equipo
 
