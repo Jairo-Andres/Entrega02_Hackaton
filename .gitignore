@@ -50,3 +50,10 @@ gradle/
 *.kotlin_module
 # Specific Kotlin profiler files
 *.profile
+
+# Gradle user home (nunca debe subirse)
+/wrapper/
+/native/
+/daemon/
+/jdks/
+/android/
